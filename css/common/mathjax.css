@@ -1,0 +1,18 @@
+.keep-markdown-body mjx-container[jax="SVG"] {
+  direction: ltr;
+  max-width: 100%;
+}
+.keep-markdown-body mjx-container[jax="SVG"][display="true"] {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: 1.25rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  text-align: center;
+  -webkit-overflow-scrolling: touch;
+}
+.keep-markdown-body mjx-container[jax="SVG"][display="true"] > svg {
+  display: inline-block;
+  max-width: none;
+}
