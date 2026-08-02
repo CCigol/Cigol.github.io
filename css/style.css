@@ -1250,8 +1250,31 @@ img[lazyload]::after {
 .keep-markdown-body > .post > img,
 .keep-markdown-body p > img,
 .keep-markdown-body > .post p > img {
+  width: auto;
+  height: auto;
+  max-width: 80%;
+  max-height: 85vh;
+  object-fit: contain;
   margin: var(--post-img-align);
   margin: 0 auto;
+}
+@media (max-width: 800px) {
+  .keep-markdown-body > img,
+  .keep-markdown-body > .post > img,
+  .keep-markdown-body p > img,
+  .keep-markdown-body > .post p > img {
+    max-width: 90%;
+    max-height: 90vh;
+  }
+}
+@media (max-width: 500px) {
+  .keep-markdown-body > img,
+  .keep-markdown-body > .post > img,
+  .keep-markdown-body p > img,
+  .keep-markdown-body > .post p > img {
+    max-width: 100%;
+    max-height: none;
+  }
 }
 .keep-markdown-body > .table-container,
 .keep-markdown-body > .post > .table-container {
