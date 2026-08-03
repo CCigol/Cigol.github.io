@@ -9,7 +9,7 @@
     
     <title>
         
-            茆诗松概统学习笔记 |
+            概率论与数理统计学习笔记 |
         
         𝓜𝓸𝓷𝓲𝓬𝓪 𝓛𝓸𝓿𝓮𝓵𝓪𝓬𝓮
     </title>
@@ -350,7 +350,7 @@ mjx-container[display="true"] + br {
             <div class="post-content-bottom border-box">
                 
                     <div class="post-title">
-                        茆诗松概统学习笔记
+                        概率论与数理统计学习笔记
                     </div>
                 
 
@@ -384,7 +384,7 @@ mjx-container[display="true"] + br {
             
                 <span class="meta-info-item post-update-date">
                     <i class="icon fa-solid fa-file-pen"></i>&nbsp;
-                    <span class="datetime" data-updated="Tue Jan 07 2025 10:00:00 GMT+0800">2025-01-07 10:00:00</span>
+                    <span class="datetime" data-updated="Mon Aug 03 2026 23:39:20 GMT+0800">2026-08-03 23:39:20</span>
                 </span>
             
         
@@ -408,9 +408,6 @@ mjx-container[display="true"] + br {
                         
                     
                             <li class="tag-item"><span class="tag-separator"><i class="icon fas fa-hashtag"></i></span><a href="/tags/%E6%A6%82%E7%8E%87%E8%AE%BA/">概率论</a></li>
-                        
-                    
-                            <li class="tag-item"><span class="tag-separator"><i class="icon fas fa-hashtag"></i></span><a href="/tags/%E8%8C%86%E8%AF%97%E6%9D%BE/">茆诗松</a></li>
                         
                     
                             <li class="tag-item"><span class="tag-separator"><i class="icon fas fa-hashtag"></i></span><a href="/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</a></li>
@@ -440,46 +437,16 @@ mjx-container[display="true"] + br {
                     
                          <h1 id="前言">前言</h1>
 <p>博主这段时间主要需要做的是关于数理基础的回顾，本文也用记录笔记的方式来书写博客，完成对于概率论与数理统计的回顾。</p>
-<p>博主目前英文水平欠佳，虽然知道最好还是去啃英文原著，但是现阶段还是通过中文书籍与课程完成对于相关知识的回顾。</p>
-<p>主要对知识点做一个提纲，混淆的知识点做补充，同时对课后部分难题进行逐步的整理解答过程。</p>
-<p>本文工作量稍大，目前仍在更新，如果一些理解在学习过程中帮助到了你，那更是深表荣幸。</p>
+<p>本文主要梳理知识提纲，补充容易混淆的知识点，并逐步整理、解答部分课后难题。</p>
+<p>本文工作量稍大，目前仍在更新，如果文中的一些学习理解能够帮助到你，我将深感荣幸。</p>
 <p>相关链接：</p>
-<p><a class="link" target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1Ks41137yP/?spm_id_from=333.337.search-card.all.click&amp;vd_source=425d57eb21120746c7b4db343bfb7b3f">中科大
-缪柏其 概统课程<i class="fas fa-external-link-alt"></i></a> 配套的是陈希孺的概统书籍，但是课程本身足够优秀</p>
-<p><a class="link" target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV18s411g7js/?spm_id_from=333.337.search-card.all.click&amp;vd_source=425d57eb21120746c7b4db343bfb7b3f">北大
-何书元 概率论课程<i class="fas fa-external-link-alt"></i></a>
-风评也不错，这里附上链接，但本文主要参考的还是中科大的视频</p>
-<p><a class="link" target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1vW41147Uw/?spm_id_from=333.337.search-card.all.click&amp;vd_source=425d57eb21120746c7b4db343bfb7b3f">浙大
-概率论课程<i class="fas fa-external-link-alt"></i></a>
-风评也不错，读者可以参考，选择一个风格最适配的老师跟进学习</p>
-<p><a class="link" target="_blank" rel="noopener" href="https://www.bilibili.com/cheese/play/ss6865?query_from=0&amp;search_id=2505826185930759287&amp;search_query=%E6%B5%99%E5%A4%A7%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1&amp;csource=common_hpsearch_null_null&amp;spm_id_from=333.337.search-card.all.click">MATHTSING
-个人教学视频，付费 概率论课程<i class="fas fa-external-link-alt"></i></a>
-本人在学习中遇到问题时搜索相关解答搜到的宝藏博主，发现其有讲全套概率论的视频，未入手，但觉得质量应该相当高，感兴趣可以入手，也可以多看其主页的其他免费分享的推导。</p>
-<p><a class="link" target="_blank" rel="noopener" href="https://book.douban.com/subject/34897672/">茆师松
-概率论与数理统计 书籍<i class="fas fa-external-link-alt"></i></a> 本文用书</p>
-<p><a class="link" target="_blank" rel="noopener" href="https://book.douban.com/subject/2201479/">陈希孺
-概率论与数理统计 书籍<i class="fas fa-external-link-alt"></i></a> 配套中科大课程</p>
-<h1 id="随机事件与概率">随机事件与概率</h1>
-<h2 id="概率论的发展缪柏其课程内容">概率论的发展（缪柏其课程内容）</h2>
-<p>公元前1400年，早期的埃及人为了忘记饥饿，聚在一起玩筛子游戏，这是可以追溯到的最早的概率性事件；</p>
-<p>到16世纪，费马和帕斯卡在通信中探讨了关于赌博分注的问题，细致的分析了，在bo“n”的游戏中（moba游戏中的表达方式，就是n局n/2+1胜的游戏模式），在双方都赢得了几局游戏的情况下停止，如何划分赌注最为公平，引出了<strong>数学期望</strong>这个概念，这被认为是当今概率论诞生的标志；</p>
-<p>在17世纪，伯努利与棣莫弗分别推出了概率论中的两个极限定理，分别是目前被广为人知的大数定律和中心极限定理；</p>
-<p>18世纪，拉普拉斯提出了古典概率模型，同时和数个数学家合力，建立了正态分布以及最小二乘的理论；</p>
-<p>19世纪，对中心极限定理完成了细致的数学证明，这段时间里，柯尔莫戈洛夫对概率论进行了公理化认证，使得其理论有了充分的依据；</p>
-<p>到现代，数学家在前人的基础上研究了概率随着时间演变的规律性，衍生出了随机过程这个科目，这个相当重要，之后学习笔记中也会对ross教授的随机过程进行细致的学习。</p>
-<h2 id="随机事件及其运算">随机事件及其运算</h2>
-<h3 id="随机现象事件变量与样本空间">随机现象、事件、变量与样本空间</h3>
-<p><strong>概率论研究的目的</strong>：概率论是研究随机现象的内在规律的一个科目。</p>
-<p><strong>随机现象</strong>：并不总是出现相同结果的现象。</p>
-<p><strong>确定性现象</strong>：总是出现相同结果的现象。</p>
-<p><strong>随机试验</strong>：随机现象的实现。</p>
-<p><strong>基本事件</strong>：这个事情每个可能出现的结果。</p>
-<p><strong>随机事件</strong>：多个基本事件组成。描述可以用字母数字或者文字描述来进行。</p>
-<p><strong>必然事件</strong>：所有可能出现的结果。常用S或Ω表示。</p>
-<p><strong>不可能事件</strong>：不可能出现的结果。</p>
-<p><strong>样本空间</strong>：所有基本事件组成的集合，也常用Ω或S表示。①样本空间中的元素可以是数也可以不是数；②随机现象的样本空间至少有两个，确定性现象的样本空间至少有一个；③样本空间内的元素个数可以是有限也可以是无限，有限个或可列的情况归为一类，称为离散样本空间，不可列无线的情况归为另一类，称为连续样本空间。</p>
-<p><strong>随机变量</strong>：单独表明随机现象结果的变量，后面会经常用到，符号化语言，方便表述。</p>
-<h3 id="事件的相互关系与运算">事件的相互关系与运算</h3>
+<p><a class="link" target="_blank" rel="noopener" href="https://book.douban.com/subject/2007351/">Rice, John A.
+(2007), Mathematical Statistics and Data Analysis<i class="fas fa-external-link-alt"></i></a> 本文用书</p>
+<p><a class="link" target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1DR4y1u7Dm/?spm_id_from=333.337.search-card.all.click&amp;vd_source=425d57eb21120746c7b4db343bfb7b3f">郑少为
+概率论<i class="fas fa-external-link-alt"></i></a> 本文课程</p>
+<p><a class="link" target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1Zb41157jp/?spm_id_from=333.337.search-card.all.click&amp;vd_source=425d57eb21120746c7b4db343bfb7b3f">郑少为
+数理统计<i class="fas fa-external-link-alt"></i></a> 本文课程</p>
+<h1 id="概率论">概率论</h1>
 
                     
                 </div>
@@ -497,10 +464,6 @@ mjx-container[display="true"] + br {
                                 
                                     <li class="tag-item border-box">
                                         <i class="icon fas fa-hashtag"></i>&nbsp;<a href="/tags/%E6%A6%82%E7%8E%87%E8%AE%BA/">概率论</a>
-                                    </li>
-                                
-                                    <li class="tag-item border-box">
-                                        <i class="icon fas fa-hashtag"></i>&nbsp;<a href="/tags/%E8%8C%86%E8%AF%97%E6%9D%BE/">茆诗松</a>
                                     </li>
                                 
                                     <li class="tag-item border-box">
@@ -680,7 +643,7 @@ mjx-container[display="true"] + br {
             <div class="pc-post-toc left-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6%E4%B8%8E%E6%A6%82%E7%8E%87"><span class="nav-number">2.</span> <span class="nav-text">随机事件与概率</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%A6%82%E7%8E%87%E8%AE%BA%E7%9A%84%E5%8F%91%E5%B1%95%E7%BC%AA%E6%9F%8F%E5%85%B6%E8%AF%BE%E7%A8%8B%E5%86%85%E5%AE%B9"><span class="nav-number">2.1.</span> <span class="nav-text">概率论的发展（缪柏其课程内容）</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6%E5%8F%8A%E5%85%B6%E8%BF%90%E7%AE%97"><span class="nav-number">2.2.</span> <span class="nav-text">随机事件及其运算</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%9A%8F%E6%9C%BA%E7%8E%B0%E8%B1%A1%E4%BA%8B%E4%BB%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%A0%B7%E6%9C%AC%E7%A9%BA%E9%97%B4"><span class="nav-number">2.2.1.</span> <span class="nav-text">随机现象、事件、变量与样本空间</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BA%8B%E4%BB%B6%E7%9A%84%E7%9B%B8%E4%BA%92%E5%85%B3%E7%B3%BB%E4%B8%8E%E8%BF%90%E7%AE%97"><span class="nav-number">2.2.2.</span> <span class="nav-text">事件的相互关系与运算</span></a></li></ol></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%A6%82%E7%8E%87%E8%AE%BA"><span class="nav-number">2.</span> <span class="nav-text">概率论</span></a></li></ol>
     </div>
 </div>
 
@@ -849,7 +812,7 @@ mjx-container[display="true"] + br {
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6%E4%B8%8E%E6%A6%82%E7%8E%87"><span class="nav-number">2.</span> <span class="nav-text">随机事件与概率</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%A6%82%E7%8E%87%E8%AE%BA%E7%9A%84%E5%8F%91%E5%B1%95%E7%BC%AA%E6%9F%8F%E5%85%B6%E8%AF%BE%E7%A8%8B%E5%86%85%E5%AE%B9"><span class="nav-number">2.1.</span> <span class="nav-text">概率论的发展（缪柏其课程内容）</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6%E5%8F%8A%E5%85%B6%E8%BF%90%E7%AE%97"><span class="nav-number">2.2.</span> <span class="nav-text">随机事件及其运算</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%9A%8F%E6%9C%BA%E7%8E%B0%E8%B1%A1%E4%BA%8B%E4%BB%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E6%A0%B7%E6%9C%AC%E7%A9%BA%E9%97%B4"><span class="nav-number">2.2.1.</span> <span class="nav-text">随机现象、事件、变量与样本空间</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BA%8B%E4%BB%B6%E7%9A%84%E7%9B%B8%E4%BA%92%E5%85%B3%E7%B3%BB%E4%B8%8E%E8%BF%90%E7%AE%97"><span class="nav-number">2.2.2.</span> <span class="nav-text">事件的相互关系与运算</span></a></li></ol></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%A6%82%E7%8E%87%E8%AE%BA"><span class="nav-number">2.</span> <span class="nav-text">概率论</span></a></li></ol>
     </div>
 </div>
 
